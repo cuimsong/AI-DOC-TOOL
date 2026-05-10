@@ -1,0 +1,32 @@
+# 环境变量配置（包含敏感信息，不要提交）
+.env
+
+# 临时文件
+temp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 输出文件
+output/
+*.pptx
+*.docx
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 模型和缓存
+*.paddle
+*.pdmodel
+*.pdiparams
+*.pdiparams.info
+
+# 日志
+*.log
+logs/
